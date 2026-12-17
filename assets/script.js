@@ -118,8 +118,8 @@
     a.href = 'https://wa.me/393315888081?text=' + encodeURIComponent(lines.join('\n'));
     a.target = '_blank';
     a.rel = 'noopener';
-    a.textContent = 'aprilo da qui';
+    a.textContent = 'aprila da qui';
     a.click();
-    status.append('Il messaggio è pronto: completa l\'invio in WhatsApp. Se WhatsApp non si è aperto, ', a, '.');
+    status.append('Il messaggio è pronto: completa l\'invio nella chat. Se la chat non si è aperta, ', a, '.');
   });
 })();
